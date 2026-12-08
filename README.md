@@ -1,16 +1,13 @@
-## Hi there 👋
+# yo, i'm shinefinna 👋
 
-<!--
-**shinefinna/shinefinna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building responsive web interfaces with TypeScript & React. Curious about design systems. Based in Malaysia.
 
-Here are some ideas to get you started:
+- 📝 I keep notes about accessible UI
+- 🤔 Thinking about design systems
+- 🧩 I like small tools that do one thing well
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shinefinna&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=highcontrast" alt="shinefinna GitHub stats" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=shinefinna&hide_border=true&theme=minimal" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/TailwindCSS-fb923c?style=for-the-badge&logoColor=white" alt="TailwindCSS" /> <img src="https://img.shields.io/badge/Vite-fb923c?style=for-the-badge&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/Next.js-fb923c?style=for-the-badge&logoColor=white" alt="Next.js" />
